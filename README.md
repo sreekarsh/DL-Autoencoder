@@ -178,19 +178,22 @@ visualize_denoising(model, test_loader)
 ### OUTPUT
 
 ### Model Summary
-<img width="582" height="355" alt="image" src="https://github.com/user-attachments/assets/d09d02c8-c580-4824-b063-985eb55b5c30" />
+<img width="1312" height="800" alt="image" src="https://github.com/user-attachments/assets/eef21027-4100-4659-804e-649eb16eef9a" />
+
 
 
 
 
 ### Training loss
-<img width="286" height="122" alt="image" src="https://github.com/user-attachments/assets/cde74482-4cd9-4473-a537-99fee631ca06" />
+<img width="1575" height="672" alt="image" src="https://github.com/user-attachments/assets/cab656f2-100d-47f0-baa0-58db841c4629" />
+
 
 
 
 
 ## Original vs Noisy Vs Reconstructed Image
-<img width="1707" height="588" alt="image" src="https://github.com/user-attachments/assets/e2c04b0e-fb29-4214-8f8e-f77db69c6a8a" />
+<img width="1765" height="608" alt="image" src="https://github.com/user-attachments/assets/46ca77df-0065-4eb6-b24c-2b30a03f6d19" />
+
 
 
 ## RESULT
